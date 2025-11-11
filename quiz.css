@@ -1,0 +1,13 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body{
+  background-image:url("https://images.pexels.com/photos/36744/agriculture-arable-clouds-countryside.jpg?_gl=1*1xiaex7*_ga*ODgyMDM1NDM0LjE3NjI4OTE1Nzg.*_ga_8JE65Q40S6*czE3NjI4OTE1NzckbzEkZzEkdDE3NjI4OTE1ODIkajU1JGwwJGgw")
+}
+#titleText{
+  color:yellow;
+}
+#quiz-container{
+  border:2px solid black;
+}
